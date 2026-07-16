@@ -11,26 +11,33 @@ Built and verified end-to-end on a Lenovo Legion 7 (RTX 5070 Laptop, 8 GB VRAM) 
 | Layer | What it does |
 |---|---|
 | **Performance core** | Sodium, Lithium, FerriteCore, ImmediatelyFast, Entity Culling, Krypton, BadOptimizations, Dynamic FPS |
-| **Visuals** | Iris + Complementary Unbound (Euphoria Patches), Bliss & Photon shaders, Distant Horizons (2–4 km LOD), Continuity, Physics Mod, Visuality, Particle Rain, Falling Leaves, LambDynamicLights, Camera Overhaul |
+| **Visuals** | Iris + Complementary Unbound (Euphoria Patches), Bliss & Photon shaders, Distant Horizons (2–4 km LOD), Continuity, Physics Mod, Visuality, Particle Rain, Falling Leaves, LambDynamicLights |
 | **Audio & immersion** | Sound Physics Remastered, AmbientSounds, Presence Footsteps |
 | **Animations** | Fresh Animations (+ all extensions), EMF/ETF, Not Enough Animations |
 | **Worldgen** | Terralith, Tectonic (+ Lithostitched), Explorify, Geophilic |
 | **Structures & villages** | Towns & Towers, Structory, YUNG's Better Dungeons / Strongholds / Witch Huts / Nether Fortresses, Dungeons & Taverns |
 | **Textures** | Patrix 128x PBR (basic + addon + items + mobs + bonus) — *requires your own [Patrix Patreon](https://www.patreon.com/patrix) subscription (~$2)* |
 
-**42 mods, 3 shader packs, 7 resource packs. Every version pinned and compatibility-verified on MC 26.1 + Fabric Loader 0.19.3.**
+**41 mods, 3 shader packs, 7 resource packs. Every version pinned and compatibility-verified on MC 26.1 + Fabric Loader 0.19.3.**
 
 ---
 
-## Recommended Hardware
+## Who This Pack Is For
 
-| | Minimum | Recommended (as built) | Notes |
-|---|---|---|---|
-| **GPU** | RTX 3060 / RX 6700 (8 GB VRAM) | RTX 5070 Laptop or better | Shaders + 128x PBR are GPU-bound |
-| **CPU** | 6 cores / 12 threads | Intel Core Ultra 9 275HX (24 threads) | Worldgen + DH LOD building love threads |
-| **RAM** | 16 GB system (8 GB to game) | 32 GB system (12 GB to game) | 128x textures need headroom |
-| **Storage** | 10 GB free, SSD | NVMe SSD | HDD will stutter on chunk load |
-| **OS / Java** | Windows 10/11 | Windows 11 | Java 25 bundled with Prism — no separate install |
+This is a **no-compromise build**. It is tuned for one hardware class and is not intended to scale down to weaker machines. If your PC matches (or beats) the reference class below, you will get the experience shown — smooth, cinematic ultra-realism out of the box.
+
+### Reference class (what it was built and verified on)
+
+| Component | Reference build | Equivalent-or-better examples |
+|---|---|---|
+| **GPU** | RTX 5070 Laptop (8 GB VRAM) | Desktop: RTX 4070 / RTX 5070 / RX 7800 XT+ · Laptop: RTX 4080 / 5070 Ti / 5080 |
+| **CPU** | Intel Core Ultra 9 275HX (24 threads) | Ryzen 9 7945HX / Intel i9-14900HX / any modern 16+ thread CPU |
+| **RAM** | 32 GB DDR5 (12 GB allocated to the game) | 32 GB strongly recommended |
+| **Storage** | NVMe SSD, ~10 GB free | Any NVMe SSD |
+| **Display** | 2560×1600 | 1440p-class; at 4K expect to run the High profile |
+| **OS / Java** | Windows 11 | Java 25 bundled with Prism — no separate install |
+
+**Below this class?** The pack will run on an 8 GB-VRAM RTX 3060-class GPU with 16 GB RAM (allocate 8 GB), but expect to play on the High profile with DH 64–128 rather than the full cinematic experience. Anything weaker than that is not supported — this pack is deliberately not built for low-end scaling.
 
 ### Measured performance (RTX 5070 Laptop, 2560×1600, Complementary Ultra profile)
 
