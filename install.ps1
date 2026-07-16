@@ -21,7 +21,7 @@ New-Item -ItemType Directory -Force -Path "$mc\mods","$mc\shaderpacks","$mc\reso
 $ProgressPreference = 'SilentlyContinue'
 $UA = "OrionPack/1.0"
 
-# ---------- MODS (40, pinned) ----------
+# ---------- MODS (41, pinned) ----------
 $mods = [ordered]@{
 # Performance core
 "fabric-api-0.154.2+26.1.2.jar"              = "https://cdn.modrinth.com/data/P7dR8mSH/versions/lOQ4tyDD/fabric-api-0.154.2%2B26.1.2.jar"
@@ -42,6 +42,7 @@ $mods = [ordered]@{
 "visuality-0.7.13+26.1.jar"                  = "https://cdn.modrinth.com/data/rI0hvYcd/versions/rjaBaaYV/visuality-0.7.13%2B26.1.jar"
 "particlerain-4.0.0-beta.10+26.1-fabric.jar" = "https://cdn.modrinth.com/data/nrikgvxm/versions/s4RPlVYL/particlerain-4.0.0-beta.10%2B26.1-fabric.jar"
 "fallingleaves-2.0.7+26.1.jar"               = "https://cdn.modrinth.com/data/WhbRG4iK/versions/JYRSvzQW/fallingleaves-2.0.7%2B26.1.jar"
+"CameraOverhaul-v2.1.1-fabric+mc26.1.jar"    = "https://cdn.modrinth.com/data/m0oRwcZx/versions/VDq7aIuZ/CameraOverhaul-v2.1.1-fabric%2Bmc%5B26.1-plus%5D-downgrade.jar"
 "lambdynamiclights-4.11.0+26.1.2.jar"        = "https://cdn.modrinth.com/data/yBW8D80W/versions/NYmekdmx/lambdynamiclights-4.11.0%2B26.1.2.jar"
 # Audio & immersion
 "sound-physics-remastered-1.5.1+26.1.2.jar"  = "https://cdn.modrinth.com/data/qyVF9oeo/versions/y3vsp51g/sound-physics-remastered-fabric-1.5.1%2B26.1.2.jar"
@@ -103,6 +104,13 @@ function Get-Files($map, $dest, $label) {
 
 $failed = @()
 $failed += Get-Files $mods    "$mc\mods"          "Mods"
+
+# Tuned Camera Overhaul config (ships with the repo; ~1/3 default intensity)
+New-Item -ItemType Directory -Force -Path "$mc\config" | Out-Null
+if (Test-Path "$PSScriptRoot\config\cameraoverhaul.toml") {
+    Copy-Item "$PSScriptRoot\config\cameraoverhaul.toml" "$mc\config\cameraoverhaul.toml" -Force
+    Write-Host "`nApplied tuned Camera Overhaul config (smooth sway, no shake)" -ForegroundColor Green
+}
 $failed += Get-Files $shaders "$mc\shaderpacks"   "Shader packs"
 $failed += Get-Files $packs   "$mc\resourcepacks" "Resource packs"
 
