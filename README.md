@@ -13,12 +13,12 @@ Built and verified end-to-end on a Lenovo Legion 7 (RTX 5070 Laptop, 8 GB VRAM) 
 | **Performance core** | Sodium, Lithium, FerriteCore, ImmediatelyFast, Entity Culling, Krypton, BadOptimizations, Dynamic FPS |
 | **Visuals** | Iris + Complementary Unbound (Euphoria Patches), Bliss & Photon shaders, Distant Horizons (2–4 km LOD), Continuity, Visuality, Particle Rain, Falling Leaves, LambDynamicLights, Camera Overhaul (custom-tuned) |
 | **Audio & immersion** | Sound Physics Remastered, AmbientSounds, Presence Footsteps |
-| **Animations** | Fresh Animations (+ all extensions), EMF/ETF, Not Enough Animations |
+| **Animations** | Fresh Animations (+ all extensions), EMF/ETF |
 | **Worldgen** | Terralith, Tectonic (+ Lithostitched), Explorify, Geophilic |
 | **Structures & villages** | Towns & Towers, Structory, YUNG's Better Dungeons / Strongholds / Witch Huts / Nether Fortresses, Dungeons & Taverns |
 | **Textures** | Patrix 128x PBR (basic + addon + items + mobs + bonus) — *requires your own [Patrix Patreon](https://www.patreon.com/patrix) subscription (~$2)* |
 
-**41 mods, 3 shader packs, 7 resource packs. Every version pinned and compatibility-verified on MC 26.1 + Fabric Loader 0.19.3.**
+**40 mods, 3 shader packs, 7 resource packs. Every version pinned and compatibility-verified on MC 26.1 + Fabric Loader 0.19.3.**
 
 ---
 
@@ -69,7 +69,7 @@ Set-ExecutionPolicy -Scope Process Bypass -Force
 .\install.ps1
 ```
 
-The script downloads all 42 mods, 3 shader packs, and the Fresh Animations resource packs — every file pulled directly from the official Modrinth CDN with pinned versions. Nothing is redistributed by this repo.
+The script downloads all 40 mods, 3 shader packs, and the Fresh Animations resource packs — every file pulled directly from the official Modrinth CDN with pinned versions. Nothing is redistributed by this repo.
 
 ### 4. Allocate memory (Prism GUI — required)
 
@@ -122,6 +122,7 @@ Worldgen mods only shape **newly generated chunks** — always create a fresh wo
 | **No Cave Dust / Tree Harvester / Collective** | They hard-require MC 26.1.2; this pack is 26.1 |
 | **Patrix `item.properties` log spam** | Normal Patrix noise, safe to ignore |
 | **Camera Overhaul must use the bundled config** | Default settings cause heavy screen shake; the installer applies [`config/cameraoverhaul.toml`](config/cameraoverhaul.toml) (~1/3 intensity) automatically |
+| **No Not Enough Animations** | On MC 26.1 it breaks eating — food never finishes consuming (infinite eat loop, hunger never fills) |
 
 ## Exact Mod Manifest
 

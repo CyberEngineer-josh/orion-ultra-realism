@@ -21,7 +21,7 @@ New-Item -ItemType Directory -Force -Path "$mc\mods","$mc\shaderpacks","$mc\reso
 $ProgressPreference = 'SilentlyContinue'
 $UA = "OrionPack/1.0"
 
-# ---------- MODS (41, pinned) ----------
+# ---------- MODS (40, pinned) ----------
 $mods = [ordered]@{
 # Performance core
 "fabric-api-0.154.2+26.1.2.jar"              = "https://cdn.modrinth.com/data/P7dR8mSH/versions/lOQ4tyDD/fabric-api-0.154.2%2B26.1.2.jar"
@@ -52,7 +52,6 @@ $mods = [ordered]@{
 # Animations
 "entity_model_features-3.2.4-26.1-fabric.jar"= "https://cdn.modrinth.com/data/4I1XuqiY/versions/3AWXQABp/entity_model_features-3.2.4-26.1-fabric.jar"
 "entity_texture_features-26.1-fabric-7.1.jar"= "https://cdn.modrinth.com/data/BVzZfTc1/versions/pzW03Rc5/entity_texture_features_26.1-fabric-7.1.jar"
-"notenoughanimations-fabric-1.12.4.jar"      = "https://cdn.modrinth.com/data/MPCX6s5C/versions/f7Jte8km/notenoughanimations-fabric-1.12.4-mc26.1.jar"
 # Config lib
 "cloth-config-26.1.154.jar"                  = "https://cdn.modrinth.com/data/9s6osm5g/versions/GFM8zh9J/cloth-config-26.1.154.jar"
 # Worldgen layer
