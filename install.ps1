@@ -21,7 +21,7 @@ New-Item -ItemType Directory -Force -Path "$mc\mods","$mc\shaderpacks","$mc\reso
 $ProgressPreference = 'SilentlyContinue'
 $UA = "OrionPack/1.0"
 
-# ---------- MODS (41, pinned) ----------
+# ---------- MODS (40, pinned) ----------
 $mods = [ordered]@{
 # Performance core
 "fabric-api-0.154.2+26.1.2.jar"              = "https://cdn.modrinth.com/data/P7dR8mSH/versions/lOQ4tyDD/fabric-api-0.154.2%2B26.1.2.jar"
@@ -39,7 +39,6 @@ $mods = [ordered]@{
 "EuphoriaPatcher-1.9.3-r5.8.1-fabric.jar"    = "https://cdn.modrinth.com/data/4H6sumDB/versions/7GNWrkGL/EuphoriaPatcher-1.9.3-r5.8.1-fabric.jar"
 "DistantHorizons-3.2.0-b-26.1.2.jar"         = "https://cdn.modrinth.com/data/uCdwusMi/versions/c0SAW45X/DistantHorizons-3.2.0-b-26.1.2-fabric-neoforge.jar"
 "continuity-3.0.1-beta.2+26.1.jar"           = "https://cdn.modrinth.com/data/1IjD5062/versions/l1mM6Ov7/continuity-3.0.1-beta.2%2B26.1.jar"
-"physics-mod-3.1.41-mc-26.1.x-fabric.jar"    = "https://cdn.modrinth.com/data/Xy8aRQKS/versions/A3vkLgL0/physics-mod-3.1.41-mc-26.1.x-fabric.jar"
 "visuality-0.7.13+26.1.jar"                  = "https://cdn.modrinth.com/data/rI0hvYcd/versions/rjaBaaYV/visuality-0.7.13%2B26.1.jar"
 "particlerain-4.0.0-beta.10+26.1-fabric.jar" = "https://cdn.modrinth.com/data/nrikgvxm/versions/s4RPlVYL/particlerain-4.0.0-beta.10%2B26.1-fabric.jar"
 "fallingleaves-2.0.7+26.1.jar"               = "https://cdn.modrinth.com/data/WhbRG4iK/versions/JYRSvzQW/fallingleaves-2.0.7%2B26.1.jar"

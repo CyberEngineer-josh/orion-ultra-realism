@@ -11,14 +11,14 @@ Built and verified end-to-end on a Lenovo Legion 7 (RTX 5070 Laptop, 8 GB VRAM) 
 | Layer | What it does |
 |---|---|
 | **Performance core** | Sodium, Lithium, FerriteCore, ImmediatelyFast, Entity Culling, Krypton, BadOptimizations, Dynamic FPS |
-| **Visuals** | Iris + Complementary Unbound (Euphoria Patches), Bliss & Photon shaders, Distant Horizons (2–4 km LOD), Continuity, Physics Mod, Visuality, Particle Rain, Falling Leaves, LambDynamicLights |
+| **Visuals** | Iris + Complementary Unbound (Euphoria Patches), Bliss & Photon shaders, Distant Horizons (2–4 km LOD), Continuity, Visuality, Particle Rain, Falling Leaves, LambDynamicLights |
 | **Audio & immersion** | Sound Physics Remastered, AmbientSounds, Presence Footsteps |
 | **Animations** | Fresh Animations (+ all extensions), EMF/ETF, Not Enough Animations |
 | **Worldgen** | Terralith, Tectonic (+ Lithostitched), Explorify, Geophilic |
 | **Structures & villages** | Towns & Towers, Structory, YUNG's Better Dungeons / Strongholds / Witch Huts / Nether Fortresses, Dungeons & Taverns |
 | **Textures** | Patrix 128x PBR (basic + addon + items + mobs + bonus) — *requires your own [Patrix Patreon](https://www.patreon.com/patrix) subscription (~$2)* |
 
-**41 mods, 3 shader packs, 7 resource packs. Every version pinned and compatibility-verified on MC 26.1 + Fabric Loader 0.19.3.**
+**40 mods, 3 shader packs, 7 resource packs. Every version pinned and compatibility-verified on MC 26.1 + Fabric Loader 0.19.3.**
 
 ---
 
@@ -120,7 +120,6 @@ Worldgen mods only shape **newly generated chunks** — always create a fresh wo
 | **Iris must stay 1.10.9** | Iris 1.11.x requires Sodium 0.9.x, which does not exist for MC 26.1 |
 | **No Wakes mod** | 0.6.0 crashes the server thread on entity splash (BetterDynamicTexture) |
 | **No Cave Dust / Tree Harvester / Collective** | They hard-require MC 26.1.2; this pack is 26.1 |
-| **Physics Mod EMF mixin warning** | Non-fatal, safe to ignore |
 | **Patrix `item.properties` log spam** | Normal Patrix noise, safe to ignore |
 
 ## Exact Mod Manifest
