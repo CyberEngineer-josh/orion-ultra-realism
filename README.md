@@ -123,6 +123,7 @@ Worldgen mods only shape **newly generated chunks** — always create a fresh wo
 | **Patrix `item.properties` log spam** | Normal Patrix noise, safe to ignore |
 | **Camera Overhaul must use the bundled config** | Default settings cause heavy screen shake; the installer applies [`config/cameraoverhaul.toml`](config/cameraoverhaul.toml) (~1/3 intensity) automatically |
 | **No Not Enough Animations** | On MC 26.1 it breaks eating — food never finishes consuming (infinite eat loop, hunger never fills) |
+| **Distant Horizons CPU Load must be lowered** | On default settings DH world-gen starves the server thread while exploring new terrain (`Can't keep up!` 20+ sec stalls — mobs freeze, hits don't register, eating won't complete). Fix: **Options → Video Settings → Distant Horizons → CPU Load → Low Impact** (or ~3 world-gen threads). LODs build slower but gameplay stays smooth; already-explored areas are cached and unaffected |
 
 ## Exact Mod Manifest
 
